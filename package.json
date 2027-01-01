@@ -1,0 +1,11 @@
+{
+  "name": "studio-publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Motor compartido de publicación. Sin dependencias, sin secretos, sin contenido.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
